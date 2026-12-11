@@ -2,62 +2,56 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<base href="/yilga/">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Page introuvable · YILGA</title>
-<meta name="description" content="Cette page n'existe pas ou plus. Retournez à l'accueil de YILGA, services à domicile à Ouagadougou.">
-<meta name="robots" content="noindex">
-<meta name="theme-color" content="#F8F6F5">
+<base href="/yilga/">
+<title>Page introuvable · Yilga</title>
+<meta name="description" content="Cette page du site Yilga n'existe pas. Revenez à l'accueil ou téléchargez l'application.">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<header class="entete">
+<header class="entete entete--claire">
   <nav class="entete__nav conteneur" aria-label="Navigation principale">
-    <a class="marque" href="index.html"><img src="assets/img/logo.png" alt="" width="32" height="32">YILGA</a>
+    <a class="marque" href="index.html">YILGA</a>
     <button class="entete__menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
     <ul class="entete__liens" id="menu">
-      <li><a href="index.html#philosophie">Philosophie</a></li>
-      <li><a href="guide-client.html">Guide</a></li>
-      <li><a href="guide-prestataire.html">Prestataires</a></li>
-      <li><a class="bouton" href="telecharger.html">Télécharger</a></li>
+      <li><a href="index.html#livraison">Livraison</a></li>
+      <li><a href="index.html#menage">Ménage</a></li>
+      <li><a href="index.html#securite">Sécurité</a></li>
+      <li><a href="prestataires.html">Devenir prestataire</a></li>
+      <li><a class="bouton bouton--blanc" href="telecharger.html">Télécharger l'app</a></li>
     </ul>
   </nav>
 </header>
 <main>
-  <section class="section studio" style="min-height:60vh;display:flex;align-items:center">
-    <div class="conteneur">
-      <span class="section__surtitre">Erreur 404</span>
-      <h1>Cette page n'existe pas.</h1>
-      <p class="section__intro" style="margin-top:14px">L'adresse est peut-être incomplète, ou la page a été déplacée.</p>
-      <div class="hero__actions"><a class="bouton" href="index.html">Retour à l'accueil</a><a class="lien" href="telecharger.html">Télécharger l'application</a></div>
-    </div>
-  </section>
+<div class="page conteneur">
+  <div class="page__tete">
+    <span class="surtitre">Erreur 404</span>
+    <h1>Cette page n'existe pas.</h1>
+    <p class="chapeau">L'adresse est peut-être incomplète, ou la page a été déplacée.</p>
+    <div class="duo__actions"><a class="bouton bouton--orange" href="telecharger.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Télécharger Yilga</a><a class="lien" href="index.html">Retour à l'accueil</a></div>
+  </div>
+</div>
 </main>
-<footer class="pied">
+<footer class="pied fond-encre sur-sombre">
   <div class="conteneur">
     <div class="pied__haut">
-      <div>
-        <a class="marque" href="index.html"><img src="assets/img/logo.png" alt="" width="32" height="32">YILGA</a>
-        <p class="pied__tagline">Services à domicile · Ouagadougou. Livraison de colis et ménage à prix fixe, avec des prestataires vérifiés.</p>
-        <div class="pied__contact"></div>
+      <div class="pied__marque"><a class="marque" href="index.html">YILGA</a><p>Livraison et ménage à Ouagadougou, par des prestataires vérifiés.</p></div>
+      <div class="pied__colonnes">
+        <div><strong>Yilga</strong><ul><li><a href="index.html#livraison">Livraison</a></li><li><a href="index.html#menage">Ménage</a></li><li><a href="prestataires.html">Devenir prestataire</a></li><li><a href="telecharger.html">Télécharger</a></li></ul></div>
+        
+        <div><strong>Contact</strong><ul><li>Ouagadougou, Burkina Faso</li></ul></div>
       </div>
-      <ul class="pied__liens">
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="index.html#philosophie">Philosophie</a></li>
-        <li><a href="guide-client.html">Guide client</a></li>
-        <li><a href="guide-prestataire.html">Guide prestataire</a></li>
-        <li><a href="telecharger.html">Télécharger</a></li>
-      </ul>
     </div>
-    <div class="pied__bas"><span>YILGA · Services à domicile</span><span>Android uniquement</span></div>
+    <p class="pied__bas">© 2026 Yilga</p>
   </div>
 </footer>
-<script src="assets/site.js"></script>
+
+<script src="assets/site.js" defer></script>
 </body>
 </html>
