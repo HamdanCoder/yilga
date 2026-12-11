@@ -20,6 +20,9 @@ RAISON_SOCIALE = ""
 ADRESSE = ""
 CONTACT = ""        # email ou numéro donné dans la politique de confidentialité
 WHATSAPP = ""       # numéro WhatsApp affiché, ex. « 70 00 00 00 »
+# Les pages légales ne sont produites et liées que lorsque les quatre coordonnées sont renseignées.
+LEGAL = all([RAISON_SOCIALE, ADRESSE, CONTACT, WHATSAPP])
+PAGES_LEGALES = ("confidentialite.html", "supprimer-mon-compte.html")
 
 
 def ou_crochet(valeur, libelle):
@@ -83,13 +86,14 @@ def entete(page, sur_orange=False):
 
 def pied():
     contact = f"<li>WhatsApp : {WHATSAPP}</li>" if WHATSAPP else ""
+    legal = '<div><strong>Légal</strong><ul><li><a href="confidentialite.html">Politique de confidentialité</a></li><li><a href="supprimer-mon-compte.html">Supprimer mon compte</a></li></ul></div>' if LEGAL else ""
     return f'''<footer class="pied fond-encre sur-sombre">
   <div class="conteneur">
     <div class="pied__haut">
       <div class="pied__marque"><a class="marque" href="index.html">YILGA</a><p>Livraison et ménage à Ouagadougou, par des prestataires vérifiés.</p></div>
       <div class="pied__colonnes">
         <div><strong>Yilga</strong><ul><li><a href="index.html#livraison">Livraison</a></li><li><a href="index.html#menage">Ménage</a></li><li><a href="prestataires.html">Devenir prestataire</a></li><li><a href="telecharger.html">Télécharger</a></li></ul></div>
-        <div><strong>Légal</strong><ul><li><a href="confidentialite.html">Politique de confidentialité</a></li><li><a href="supprimer-mon-compte.html">Supprimer mon compte</a></li></ul></div>
+        {legal}
         <div><strong>Contact</strong><ul>{contact}<li>Ouagadougou, Burkina Faso</li></ul></div>
       </div>
     </div>
@@ -459,12 +463,16 @@ PAGES = [
 
 def main():
     for page, titre, description, corps, options in PAGES:
+        if page in PAGES_LEGALES and not LEGAL:
+            if os.path.exists(os.path.join(RACINE, page)):
+                os.remove(os.path.join(RACINE, page))
+            continue
         with open(os.path.join(RACINE, page), "w", encoding="utf-8") as f:
             f.write(document(page, titre, description, corps(), **options))
         print(page)
     manquants = [n for n, v in [("RAISON_SOCIALE", RAISON_SOCIALE), ("ADRESSE", ADRESSE), ("CONTACT", CONTACT), ("WHATSAPP", WHATSAPP)] if not v]
     if manquants:
-        print("À renseigner avant de publier : " + ", ".join(manquants))
+        print("Pages légales non produites, à renseigner : " + ", ".join(manquants))
 
 
 if __name__ == "__main__":

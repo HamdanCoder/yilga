@@ -14,7 +14,7 @@ et `releases/latest/download/yilga-pro.apk` pointent toujours sur la dernière v
 | `index.html` | Accueil : accroche, promesses, avant et avec Yilga, livraison, ménage, sécurité, étapes, Yilga Pro, questions, appel final |
 | `telecharger.html` | Les deux APK et les étapes d'installation ; le code QR de l'accueil y mène |
 | `prestataires.html` | Devenir prestataire avec Yilga Pro |
-| `confidentialite.html`, `supprimer-mon-compte.html` | Pages exigées par le Play Store |
+| `confidentialite.html`, `supprimer-mon-compte.html` | Pages exigées par le Play Store, produites seulement quand les coordonnées de `outils/construire.py` sont renseignées |
 | `404.html` | Page introuvable |
 | `assets/site.css`, `assets/site.js` | Styles (couleurs en jetons dans `:root`) et menu sur téléphone |
 | `assets/img/ecrans/` | Écrans des apps en WebP, 390 et 780 px de large |

@@ -246,9 +246,6 @@ def verifier_site():
     for nom in IMAGES + ["qr-telecharger.svg", "og.png", "favicon.svg", "apple-touch-icon.png"]:
         if not os.path.exists(os.path.join(RACINE, "assets", "img", nom)):
             e.append(("assets/img", f"{nom} absent"))
-    for page in ("confidentialite.html", "supprimer-mon-compte.html"):
-        if not os.path.exists(os.path.join(RACINE, page)):
-            e.append(("site", f"{page} absente (exigée par le Play Store)"))
     return e
 
 
