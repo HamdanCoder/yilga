@@ -12,14 +12,14 @@ RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://hamdancoder.github.io/yilga/"
 APK_CLIENT = "https://github.com/HamdanCoder/yilga/releases/latest/download/yilga-client.apk"
 APK_PRO = "https://github.com/HamdanCoder/yilga/releases/latest/download/yilga-pro.apk"
-MISE_A_JOUR = "10 décembre 2026"
+MISE_A_JOUR = "20 décembre 2026"
 
 # Coordonnées publiques de Yilga. Vides, les pages légales affichent un crochet « [à renseigner] »
 # et outils/verifier.py refuse la publication.
-RAISON_SOCIALE = ""
-ADRESSE = ""
-CONTACT = ""        # email ou numéro donné dans la politique de confidentialité
-WHATSAPP = ""       # numéro WhatsApp affiché, ex. « 70 00 00 00 »
+RAISON_SOCIALE = "Hamadou Habiboulouye CISSE"
+ADRESSE = "Somgandé, Ouagadougou"
+CONTACT = "hamdancisse226@gmail.com"        # email ou numéro donné dans la politique de confidentialité
+WHATSAPP = "+226 66 55 11 49"       # numéro WhatsApp affiché, ex. « 70 00 00 00 »
 # Les pages légales ne sont produites et liées que lorsque les quatre coordonnées sont renseignées.
 LEGAL = all([RAISON_SOCIALE, ADRESSE, CONTACT, WHATSAPP])
 PAGES_LEGALES = ("confidentialite.html", "supprimer-mon-compte.html")
