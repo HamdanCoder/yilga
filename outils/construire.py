@@ -16,7 +16,7 @@ MISE_A_JOUR = "20 décembre 2026"
 
 # Coordonnées publiques de Yilga. Vides, les pages légales affichent un crochet « [à renseigner] »
 # et outils/verifier.py refuse la publication.
-RAISON_SOCIALE = "Hamadou Habiboulouye CISSE"
+RAISON_SOCIALE = "Hamadou Habiboulaye CISSE"
 ADRESSE = "Somgandé, Ouagadougou"
 CONTACT = "hamdancisse226@gmail.com"        # email ou numéro donné dans la politique de confidentialité
 WHATSAPP = "+226 66 55 11 49"       # numéro WhatsApp affiché, ex. « 70 00 00 00 »
